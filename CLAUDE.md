@@ -5,6 +5,7 @@ Read README, docs/ARCHITECTURE.md, docs/FORMAL_MODEL.md, docs/ROADMAP.md, experi
 Current validated scope: finite two-input Boolean semantic search; host Python, not RTL. Run:
 - python -m unittest discover -s tests -v
 - python -m sim.demo > /tmp/p0.json && diff -u experiments/results.json /tmp/p0.json
+- python -m sim.export (reproduces generated witness Verilog and SVG; not compiled yet)
 
 Do not turn this into a generic AI chatbot, a fixed mode-switching accelerator or a CPU with prewritten solutions. Do not claim autonomous hardware when configurations are selected by a host. Keep experiment inputs as specifications, not algorithm recipes. Maintain explicit evidence levels, compare fair resource budgets, count reconfiguration/learning cost, do not hide failed experiments.
 

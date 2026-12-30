@@ -21,8 +21,9 @@ Requires Python 3.10+; no packages.
 ```sh
 python -m unittest discover -s tests -v
 python -m sim.demo
+python -m sim.export
 ```
-See [measured P0 report](experiments/P0.md), [machine-readable results](experiments/results.json) and [discovery figure](assets/p0-discovery.svg). The simulator searches finite acyclic NAND networks given an exhaustive truth-table goal. It does not receive the solution network. A verified learned XOR macro is then offered for a new XNOR target. Search counts and abstract operation counts are not silicon power, latency or throughput.
+See [measured P0 report](experiments/P0.md), [machine-readable results](experiments/results.json) and [discovery figure](assets/p0-discovery.svg). A generated [NAND netlist](experiments/generated/xor.v) and [witness diagram](assets/p0-xor-netlist.svg) derive directly from the verified search result (not yet compiled in an HDL tool). The simulator searches finite acyclic NAND networks given an exhaustive truth-table goal. It does not receive the solution network. A verified learned XOR macro is then offered for a new XNOR target. Search counts and abstract operation counts are not silicon power, latency or throughput.
 
 ## Research documents
 - [Manifesto and architecture](docs/ARCHITECTURE.md)
