@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="P0 model results: XNOR warm search visits 13 states versus 126 cold; both represent five NAND instances">
+<rect width="1000" height="520" rx="24" fill="#0c1d2f"/>
+<g font-family="Arial" fill="#eaf7fa"><text x="45" y="47" font-size="15" letter-spacing="2" fill="#82dacf">HYDROCHIP / REPRODUCIBLE P0 MODEL</text><text x="45" y="90" font-size="31" font-weight="700">One learned operation, a smaller search</text><text x="45" y="120" font-size="16" fill="#b4c7d5">XNOR goal · cold NAND-only search vs learned XOR macro available</text>
+<text x="45" y="179" font-size="19" font-weight="700">Expanded search states</text><text x="45" y="226" font-size="16">Cold</text><text x="45" y="268" font-size="16">Warm</text>
+<rect x="140" y="200" width="756" height="32" rx="6" fill="#4c7390"/><rect x="140" y="242" width="78" height="32" rx="6" fill="#22b8a7"/><text x="909" y="223" font-size="19" font-weight="700">126</text><text x="231" y="265" font-size="19" font-weight="700">13</text>
+<text x="45" y="326" font-size="19" font-weight="700">Expanded primitive NAND instances</text><text x="45" y="370" font-size="16">Cold</text><text x="45" y="412" font-size="16">Warm</text>
+<rect x="140" y="344" width="756" height="32" rx="6" fill="#4c7390"/><rect x="140" y="386" width="756" height="32" rx="6" fill="#22b8a7"/><text x="909" y="367" font-size="19" font-weight="700">5</text><text x="909" y="409" font-size="19" font-weight="700">5</text>
+<text x="45" y="468" font-size="15" fill="#b4c7d5">Warm search excludes earlier learning cost (79 states for XOR). No power, timing or silicon claim.</text><text x="45" y="493" font-size="14" fill="#82dacf">All four input assignments verified · source: experiments/results.json · Python model</text>
+</g></svg>

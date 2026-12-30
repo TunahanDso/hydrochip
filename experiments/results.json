@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "model": "finite 2-input Boolean truth-table semantic BFS; not RTL",
+  "xor_discovery": {
+    "goal": 6,
+    "nodes": [
+      {
+        "value": 7,
+        "op": "NAND",
+        "a": 10,
+        "b": 12
+      },
+      {
+        "value": 13,
+        "op": "NAND",
+        "a": 10,
+        "b": 7
+      },
+      {
+        "value": 11,
+        "op": "NAND",
+        "a": 12,
+        "b": 7
+      },
+      {
+        "value": 6,
+        "op": "NAND",
+        "a": 13,
+        "b": 11
+      }
+    ],
+    "expanded": 79,
+    "generated": 1303,
+    "abstract_nodes": 4,
+    "expanded_primitive_instances": 4,
+    "verified_exhaustively": true
+  },
+  "learned_genome": {
+    "name": "G_XOR",
+    "table": 6,
+    "nodes": [
+      {
+        "value": 7,
+        "op": "NAND",
+        "a": 10,
+        "b": 12
+      },
+      {
+        "value": 13,
+        "op": "NAND",
+        "a": 10,
+        "b": 7
+      },
+      {
+        "value": 11,
+        "op": "NAND",
+        "a": 12,
+        "b": 7
+      },
+      {
+        "value": 6,
+        "op": "NAND",
+        "a": 13,
+        "b": 11
+      }
+    ]
+  },
+  "xnor_cold": {
+    "goal": 9,
+    "nodes": [
+      {
+        "value": 5,
+        "op": "NAND",
+        "a": 10,
+        "b": 10
+      },
+      {
+        "value": 7,
+        "op": "NAND",
+        "a": 10,
+        "b": 12
+      },
+      {
+        "value": 3,
+        "op": "NAND",
+        "a": 12,
+        "b": 12
+      },
+      {
+        "value": 14,
+        "op": "NAND",
+        "a": 5,
+        "b": 3
+      },
+      {
+        "value": 9,
+        "op": "NAND",
+        "a": 7,
+        "b": 14
+      }
+    ],
+    "expanded": 126,
+    "generated": 2486,
+    "abstract_nodes": 5,
+    "expanded_primitive_instances": 5,
+    "verified_exhaustively": true
+  },
+  "xnor_warm": {
+    "goal": 9,
+    "nodes": [
+      {
+        "value": 5,
+        "op": "NAND",
+        "a": 10,
+        "b": 10
+      },
+      {
+        "value": 9,
+        "op": "G_XOR",
+        "a": 12,
+        "b": 5
+      }
+    ],
+    "expanded": 13,
+    "generated": 238,
+    "abstract_nodes": 2,
+    "expanded_primitive_instances": 5,
+    "verified_exhaustively": true
+  },
+  "limitations": [
+    "one output, 2 binary inputs",
+    "primitive instance count is not area",
+    "no physical routing, timing, power or configuration cost",
+    "search minimizes abstract node additions, not physical cost",
+    "host Python is the search controller"
+  ]
+}
