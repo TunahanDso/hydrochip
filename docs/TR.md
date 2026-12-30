@@ -13,3 +13,5 @@ Hydrochip, YTÜ CORE bünyesinde amaç güdümlü, deneyimlerinden öğrenen ve 
 **İlk çalışma:** Python ile yalnızca doğruluk tablosundan NAND ağı arayan, tüm girişlerde doğrulayan ve keşfedilen XOR'u sonraki XNOR görevinde kullanan P0 modeli. Bu, donanımsal prototip, tam işlemci veya silikon verimlilik kanıtı değildir.
 
 İlerleme: [yol haritası](ROADMAP.md), [matematiksel model](FORMAL_MODEL.md), [mimari](ARCHITECTURE.md), [deney](../experiments/P0.md).
+
+**P1 ve ilk RTL çalışması** — Üç giriş ve iki çıkış için arama yapıldı. Tam toplayıcı beş, yarım toplayıcı üç hücreye yerleşti. Bilgisayarda bulunan ayarlar devre simülasyonuna aktarılıyor. Tekrar üretmek için önce `python -m sim.fabric`, ardından [deney raporundaki](../experiments/P1.md) komutu çalıştırın. [Yarışma hedefleri](COMPETITIONS.md) başvuru öncesi kontrol edilecek koşulları içerir.

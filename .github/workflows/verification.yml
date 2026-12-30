@@ -13,5 +13,5 @@ jobs:
       - run: python -m sim.export && git diff --exit-code -- assets/p0-xor-netlist.svg experiments/generated/xor.v
       - run: python -m sim.fabric && git diff --exit-code -- experiments/generated
       - run: sudo apt-get update -qq && sudo apt-get install -y iverilog yosys
-      - run: iverilog -g2012 -s tb -o /tmp/fabric rtl/*.sv && vvp /tmp/fabric
+      - run: python -m sim.vectors > vectors.txt && iverilog -g2012 -s tb -o /tmp/fabric rtl/*.sv && vvp /tmp/fabric
       - run: yosys -p 'read_verilog -sv rtl/fabric.sv; synth -top fabric; check -assert; stat'
